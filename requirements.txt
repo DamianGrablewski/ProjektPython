@@ -1,1 +1,10 @@
-
+pandas
+numpy
+lxml
+html5lib
+beautifulsoup4
+seaborn
+matplotlib
+scikit-learn
+scipy
+statsmodels
